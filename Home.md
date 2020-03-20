@@ -1,0 +1,3 @@
+Welcome to the MadeInAsia wiki!
+
+Äh ja hi! Hier ist Lea... wegen dem Tileset. Also das pinke im Tileset ist nur da, damit ihr wisst das da nix sein soll. Ich werde bei den späteren Gegenständen wo Sachen transparent sind auch dieses pink benutzen, damit ihr das herausfiltern könnt... achja und es wäre schön wenn ihr mir sagen könntet was genau ich noch für gegenstände und tiles alles machen soll, damit ich mir einen Plan machen kann, was wir noch alles brauchen :) Das wars...
